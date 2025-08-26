@@ -1,0 +1,63 @@
+# This is a comprehensive .gitignore file for the 'mr-elite-2' project,
+# based on the provided directory structure.
+
+# Global ignores for common operating systems and editors
+.DS_Store
+.env
+.env.local
+.vscode/
+
+# Python-specific ignores (for the 'backend' directory)
+# Virtual environments
+/backend/venv/
+
+# Byte-compiled and temporary files
+/backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files and migration-related files
+/backend/mrelite2.db
+/backend/migrate_resume_structure.py
+/backend/migrate_user_fields.py
+/backend/reset_database.py
+# The `init_db.py` file is a script, so it's often kept.
+# If you don't want it, you can uncomment the line below.
+# /backend/init_db.py
+
+# Output and temporary data files
+/backend/output/
+/output/
+/backend/KanishkCV (1).pdf
+/backend/data/
+
+# JavaScript/Node.js-specific ignores (for the 'frontend' directory)
+# Node.js dependency directory
+/frontend/node_modules/
+
+# Build and distribution directories
+/frontend/dist/
+/frontend/build/
+
+# Package manager lock files (if you want to ignore them)
+# It's generally recommended to commit `package-lock.json` for consistent builds,
+# but if you prefer to ignore it, uncomment the line below.
+# /frontend/package-lock.json
+
+# Resume Parser - it looks like a separate tool or a submodule
+# If `resume-parser` contains temporary files, they should be listed here.
+# Based on the `tree` output, it's an empty directory, so there's nothing to ignore yet.
+
+# Docker
+Dockerfile.bak
+
+# Log files and other temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Other miscellaneous files and directories
+/data/
